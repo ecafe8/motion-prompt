@@ -1,9 +1,9 @@
 # Motion Prompt
 
-**English** | [日本語](README.ja.md)
+**English** | [日本語](README.ja.md) | [简体中文](README.zh-Hans.md)
 
 > 日本語の説明は [README.ja.md](README.ja.md) にあります。
-> 中文用户：所有名称一览都有简体中文和繁體中文版本，见 [`packs/`](packs/README.md)。
+> 中文用户：简体中文说明见 [README.zh-Hans.md](README.zh-Hans.md)，画廊可直接打开[简体中文版](https://ecafe8.github.io/motion-prompt/?lang=zh-Hans)；名称一览另有繁體中文版本，见 [`packs/`](packs/README.md)。
 > En español: todas las listas de nombres están en español en [`packs/`](packs/README.md).
 > The name lists are in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese (see [`packs/`](packs/README.md)); the gallery is in English, Japanese and Simplified Chinese. For another language, give [`make-your-own/prompts/en/01-translate.md`](make-your-own/prompts/en/01-translate.md) to a coding AI.
 
@@ -14,6 +14,7 @@ A library of names for the things you ask an AI to make. Each name comes with a 
 | ![Motion graphics names 01–08](assets/preview-motion.gif) | ![Camera move names 01–08](assets/preview-camera.gif) |
 
 - Gallery (every sample, moving): https://ecafe8.github.io/motion-prompt/
+- Gallery in Simplified Chinese: https://ecafe8.github.io/motion-prompt/?lang=zh-Hans
 - Name lists you can read here on GitHub: [`packs/`](packs/README.md)
 - Examples from other people who share names with samples (embeds and links to their posts on X): https://ecafe8.github.io/motion-prompt/found.html
 
@@ -227,9 +228,9 @@ The script makes GET requests for the text files below and nothing else. Nothing
 | File | Contents |
 |---|---|
 | `catalog.json` | version, count, packs, and every element's names, meaning, summary, spec and tags |
-| `{ja,en}/catalog.tsv` | the index as tab-separated text (id, pack, category, title, tags, summary) |
-| `{ja,en}/e/{id}.txt` | a single element: attribution line, what it shows, the spec, then its code |
-| `{ja,en}/p/{id}.txt` | the copy-paste prompt for one element |
+| `{ja,en,zh-Hans}/catalog.tsv` | the index as tab-separated text (id, pack, category, title, tags, summary) |
+| `{ja,en,zh-Hans}/e/{id}.txt` | a single element: attribution line, what it shows, the spec, then its code |
+| `{ja,en,zh-Hans}/p/{id}.txt` | the copy-paste prompt for one element |
 | `kit/{pack}.js` | the shared code of a pack |
 
 If you clone this whole repository, the CLI reads the local `api/v1` first and needs no network. Downloaded data is kept on disk, and the saved copy is used when the source cannot be reached.

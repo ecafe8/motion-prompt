@@ -1,6 +1,6 @@
 # Motion Prompt
 
-[English](README.md) | **日本語**
+[English](README.md) | **日本語** | [简体中文](README.zh-Hans.md)
 
 AIに何かを作ってもらうときに使う「名前」のライブラリです。名前の1つずつに、動く見本・一言の意味・AIへの頼み方の例が付いています。いま入っているのは、モーショングラフィックスの動き（`motion`）、カメラワーク（`camera`）、UIパーツの名前（`ui`）、LP・Webサイトの演出（`lp`）、写真の表現・光と画風（`photo`）、モーショングラフィックスの演出 第2弾（`motion2`）、LP・Webサイトの演出 第2弾（`lp2`）、カメラワークと切り替え 第2弾（`camera2`）、画像生成で使う画風の名前（`artstyle`）、資料で使う図解・グラフの名前（`diagram`）、LP・Webサイトの演出 第3弾（`lp3`）の11種類で、それぞれ24個、合わせて264個です。同じような名前の見本を、自分の分野・自分の言語で作るためのプロンプトも入っています。
 
@@ -9,6 +9,7 @@ AIに何かを作ってもらうときに使う「名前」のライブラリで
 | ![モーショングラフィックスの名前 01–08](assets/preview-motion.gif) | ![カメラワークの名前 01–08](assets/preview-camera.gif) |
 
 - ギャラリー（全部の見本が動きます）: https://ecafe8.github.io/motion-prompt/
+- 简体中文のギャラリー: https://ecafe8.github.io/motion-prompt/?lang=zh-Hans
 - GitHub の上でそのまま読める名前の一覧: [`packs/`](packs/README.md)
 - 名前と見本を公開しているほかの人たちの事例（X のポストの埋め込みとリンク）: https://ecafe8.github.io/motion-prompt/found.html
 
@@ -40,7 +41,7 @@ AIに何かを作ってもらうときに使う「名前」のライブラリで
 | 217–240 | `diagram`: 資料で使う図解・グラフの名前 | 24 | [日本語](packs/diagram/README.ja.md) · [English](packs/diagram/README.md) · [Español](packs/diagram/README.es.md) · [简体中文](packs/diagram/README.zh-Hans.md) · [繁體中文](packs/diagram/README.zh-Hant.md) |
 | 241–264 | `lp3`: LP・Webサイトの演出 第3弾 | 24 | [日本語](packs/lp3/README.ja.md) · [English](packs/lp3/README.md) · [Español](packs/lp3/README.es.md) · [简体中文](packs/lp3/README.zh-Hans.md) · [繁體中文](packs/lp3/README.zh-Hant.md) |
 
-一覧には、番号・名前・英語名・一言の意味・AIへの頼み方の例が並んでいます。一覧は日本語・英語・スペイン語・中国語（簡体字・繁体字）で読めます（ギャラリーの画面は日本語と英語）。同じ名前が[ギャラリー](https://ecafe8.github.io/motion-prompt/)で動きます。
+一覧には、番号・名前・英語名・一言の意味・AIへの頼み方の例が並んでいます。一覧は日本語・英語・スペイン語・中国語（簡体字・繁体字）で読めます（ギャラリーの画面は日本語・英語・简体中文）。同じ名前が[ギャラリー](https://ecafe8.github.io/motion-prompt/)で動きます。
 
 パックごとに見た目が違います。モーショングラフィックス（第1弾・第2弾）は濃紺に4色、カメラワーク（第1弾・第2弾）は薄いグレーに青1色です。UIパーツは温かみのある白に黒と青1色で、カーソルが触れると部品が動きます。LP・Webサイトの演出（第1弾・第2弾）は、薄いグレーの机の上に白いブラウザの窓を描き、差し色は朱、ページの中の写真には青を使います。第3弾は同じブラウザの窓を、カメラワークと同じ薄いグレーに青1色で描いています。写真の表現には共通の色がなく、カードごとにその場面の色で描き、効果がかかっては戻るので前後を見比べられます。画風の名前だけは図形で描かず、同じ下絵を画像生成AIに渡してそれぞれの画風で描き直させた画像を使い、下絵から斜めのワイプで切り替えています。図解・グラフの名前は、薄いグレーの地にグレーと3段の青だけの平面で、図やグラフが少しずつ組み上がり、止まってから消えます。わざとそうしています。パックがそろえるべきなのは名前であって、決まった見た目ではありません。
 
@@ -225,9 +226,9 @@ AI は次の順に進めます。
 | ファイル | 内容 |
 |---|---|
 | `catalog.json` | 版、件数、パック、全要素の名前・一言の意味・要約・仕様・タグ |
-| `{ja,en}/catalog.tsv` | 1 行 1 要素の一覧（id、pack、category、title、tags、summary） |
-| `{ja,en}/e/{id}.txt` | 要素 1 個: ライセンス行、説明、仕様、コード |
-| `{ja,en}/p/{id}.txt` | 要素 1 個のコピー用プロンプト |
+| `{ja,en,zh-Hans}/catalog.tsv` | 1 行 1 要素の一覧（id、pack、category、title、tags、summary） |
+| `{ja,en,zh-Hans}/e/{id}.txt` | 要素 1 個: ライセンス行、説明、仕様、コード |
+| `{ja,en,zh-Hans}/p/{id}.txt` | 要素 1 個のコピー用プロンプト |
 | `kit/{pack}.js` | パックの共通コード |
 
 このリポジトリを丸ごと clone して使う場合、CLI は手元の `api/v1` を優先して読むので、ネットワークは不要です。取得したデータはディスクに保存され、取得元に届かないときは保存済みの分を使います。
