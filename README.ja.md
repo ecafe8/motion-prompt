@@ -217,8 +217,9 @@ AI は次の順に進めます。
 
 データは静的ファイルで、次の場所から読みます。CLI はこれらを取得するだけで、あなたのプロジェクトの情報を送信しません。`pick` は手元（127.0.0.1）に一時的な受け口を開き、ギャラリーの「AIに渡す」から、選んだ番号とメモだけを受け取ります。
 
-1. `https://showheyohtaki.github.io/motion-prompt/api/v1/`
-2. 1 に届かないとき: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
+1. `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`
+2. 1 に届かないとき: `https://showheyohtaki.github.io/motion-prompt/api/v1/`
+3. さらに届かないとき: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
 
 | ファイル | 内容 |
 |---|---|

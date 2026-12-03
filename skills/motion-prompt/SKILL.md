@@ -80,10 +80,10 @@ Not every pack is about video.
 
 ## Troubleshooting
 
-- **Exit code 3: no data source answered.** The script downloads from `showheyohtaki.github.io` and, failing that, from `raw.githubusercontent.com`. A sandboxed agent often has no network by default, so request network access for this one command and retry. With a local clone of the repository you can skip the network: `MOTION_PROMPT_BASE=/path/to/motion-prompt/api/v1`. When neither works and the cache is empty, stop and report it to the user rather than writing the motion yourself and presenting it as a catalog element.
+- **Exit code 3: no data source answered.** The script downloads from this fork (`raw.githubusercontent.com/ecafe8/motion-prompt`) first and, failing that, from upstream (`showheyohtaki.github.io`, then upstream raw). A sandboxed agent often has no network by default, so request network access for this one command and retry. With a local clone of the repository you can skip the network: `MOTION_PROMPT_BASE=/path/to/motion-prompt/api/v1`. When neither works and the cache is empty, stop and report it to the user rather than writing the motion yourself and presenting it as a catalog element.
 - **Unknown ID** (exit code 1): the number is not in the catalog. Tell the user and offer the closest `search` results.
 - **`pick` ended with exit code 4**: nobody pressed 「AIに渡す」 in time. Nothing was chosen; ask the user and run `pick` again if they want. If no browser window appeared, give the user the URL that `pick` printed, or have them copy their picks with 「選んだ物をコピー」 and paste them into the chat.
-- **Node.js is missing.** Everything the script reads is a plain text file under `https://showheyohtaki.github.io/motion-prompt/api/v1/`, so any HTTP client can stand in for it:
+- **Node.js is missing.** Everything the script reads is a plain text file under `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`, so any HTTP client can stand in for it:
   - `en/catalog.tsv` (or `ja/catalog.tsv`) is the index, tab-separated: id, pack, category, title, tags, summary. Filter it with `grep`.
   - `en/e/012.txt` is element #012 with its spec and code.
   - `kit/motion.js` is the kit of the `motion` pack.

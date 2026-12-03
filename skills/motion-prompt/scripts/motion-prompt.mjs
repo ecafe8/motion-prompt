@@ -11,7 +11,9 @@ import { fileURLToPath } from 'node:url';
 
 const VERSION = '0.1.0';
 const SITE = 'https://showheyohtaki.github.io/motion-prompt/';
+// Fork default: read this fork's data first; upstream stays as fallback.
 const REMOTES = [
+  'https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1',
   'https://showheyohtaki.github.io/motion-prompt/api/v1',
   'https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1',
 ];

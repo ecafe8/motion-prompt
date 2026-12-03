@@ -219,8 +219,9 @@ Three files make up the skill: the instructions (`SKILL.md`), notes on moving an
 
 The script makes GET requests for the text files below and nothing else. Nothing from your project is uploaded. `pick` also opens a temporary listener on your own machine (127.0.0.1) that receives only the numbers and note sent by "Send to AI" in the gallery.
 
-1. `https://showheyohtaki.github.io/motion-prompt/api/v1/`
-2. if that is unreachable: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
+1. `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`
+2. if that is unreachable: `https://showheyohtaki.github.io/motion-prompt/api/v1/`
+3. then: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
 
 | File | Contents |
 |---|---|
