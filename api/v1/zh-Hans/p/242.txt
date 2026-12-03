@@ -1,0 +1,16 @@
+请使用「滚动序列帧动画（Image sequence on scroll）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #242
+
+含义: 产品随着滚动旋转
+示例展示: Scrolling turns a lemon soda can and scrolling back turns it the other way. The motion is a swap between 36 frames; the frame number and a progress line show where it is.
+规格:
+- A 511 × 170 viewport: product copy and a 150 px progress line on the left, a can (radius 36, height 118) on the right. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Scroll s: 0→1 over 0.3–2.3 s, 1→0 over 2.9–4.4 s (cubic ease-in-out). Frame f = floor(s × 36): 36 frames per turn, 10° per frame.
+- No interpolation between frames: the picture only changes when f changes, so slow scrolling reads as stepping through frames.
+- The can's label, dots and lettering sit at longitudes φ: x = 36·sin(φ + f × 10°), shown only on the side where cos is positive and squeezed by cos. Shading on both edges.
+- A "frame 004 / 36" readout and the progress line follow f; the scrollbar on the right follows the scroll.
+适用场景: Use it to show a product all the way round, or to let the scroll drive a video-like sequence as on Apple product pages.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/242.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

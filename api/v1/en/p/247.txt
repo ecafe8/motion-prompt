@@ -11,6 +11,6 @@ Spec:
 - Unlike #058 Carousel (slide sideways one by one), the covers on both sides are turned away and stacked like a 3D shelf.
 When to use it: Use it to browse albums, books or packaging, anything with a cover people pick by sight.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/247.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/247.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

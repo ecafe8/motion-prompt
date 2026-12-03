@@ -1,7 +1,7 @@
-// Motion Prompt #241-264 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#241
+// Motion Prompt #241-264 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#241
 //
 // Kit for pack "lp3" (Landing page & web effects, part 3 / LP・Webサイトの演出 第3弾): the constants and helpers its elements share.
-// Elements #241-264 · 539x208 px · cycle 9.4 s. Element code: https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/<id>.txt (or /ja/).
+// Elements #241-264 · 539x208 px · cycle 9.4 s. Element code: https://ecafe8.github.io/motion-prompt/api/v1/en/e/<id>.txt (or /ja/, /zh-Hans/).
 //
 // Run one element standalone in a browser:
 //   1. paste this file into a <script>,

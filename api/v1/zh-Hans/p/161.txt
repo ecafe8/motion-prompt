@@ -1,0 +1,16 @@
+请使用「视图过渡（View transition (shared element)）」,「落地页与网页效果（第 2 弹）」中的一个名称。
+Motion Prompt #161
+
+含义: 列表中的照片直接展开为详情页
+示例展示: Clicking a photo in the list grows that same photo into the image at the top of the detail page while the rest changes to the detail page; going back shrinks it into place.
+规格:
+- A 511 × 168 viewport with three photos in a list (143 × 80, radius 6). The middle photo is clicked at 0.75 s, and "← 一覧へ" (back to list) on the detail page at 3.05 s. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Forward: over 0.85–1.45 s (0.6 s, cubic ease-in-out) the clicked photo moves and resizes continuously from its list slot to the 479 × 94 image at the top of the detail page (radius 8). It stays one photo throughout.
+- The other photos and the heading fade out over the first 62% of the move; the detail title, text and back button fade in over the last 40%. At 50% the URL changes from /works to /works/02.
+- Back: over 3.15–3.75 s (0.6 s) the same move runs in reverse to the list slot.
+- This is how the View Transitions API looks when the list photo and the detail photo share the same view-transition-name.
+适用场景: Use it on galleries or product pages that go back and forth between a list and a detail view, so people never lose track of what they opened.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/161.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp2.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

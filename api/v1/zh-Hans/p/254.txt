@@ -1,0 +1,16 @@
+请使用「滑动卡片（Swipe cards）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #254
+
+含义: 向左或向右甩出卡片
+示例展示: The top card of a stack of recipe cards is dragged right, shows a "LIKE" stamp and flies off tilting while the card below moves up; the next one is flicked left with "NOPE".
+规格:
+- A 511 × 170 viewport: three 156 × 144 cards (radius 14) stacked, each one back 6% smaller and 9 px lower. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Card 1: dragged 90 px right over 0.3–1.1 s (ease-in-out), then flies 320 px further over 1.1–1.45 s (cubic ease-in). Card 2: the same to the left over 2.4–3.2 s.
+- Rotation = horizontal offset × 0.0016 rad (about 8° at 90 px). The stamp is fully visible at 60 px: blue "LIKE" on the right, gray "NOPE" on the left.
+- After a card flies, the ones below move forward one step over 1.1–1.5 s (3.2–3.6 s, cubic ease-out) and a new card fades in at the back.
+- The grab handle moves with the card while dragging and returns to the middle after release.
+适用场景: Use it for recommendations, quizzes or preference setup where people decide one card at a time.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/254.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

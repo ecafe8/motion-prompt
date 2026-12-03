@@ -22,7 +22,7 @@
       installSkillP: 'ターミナルで実行します。入れたあとは、AIに「motion-prompt のライブラリ出して」と頼むと、このギャラリーが開きます。選んで「AIに渡す」を押すと、AIに届きます。',
       installPromptH: 'プロンプトで導入',
       installPromptP: '下の文を Claude Code や Codex に貼ると、AIがスキルを入れて使い方を教えてくれます。',
-      installPrompt: 'https://github.com/showheyohtaki/motion-prompt を読んで、motion-prompt スキルをこの環境に入れてください。入れたら、使い方を3行で教えてください。',
+      installPrompt: 'https://github.com/ecafe8/motion-prompt を読んで、motion-prompt スキルをこの環境に入れてください。入れたら、使い方を3行で教えてください。',
       copy: 'コピー', copied: 'コピーしました', copyFailed: 'コピーできませんでした',
       copyCmdLabel: '導入コマンドをコピー', copyInstallLabel: '導入用のプロンプトをコピー',
       galleryH: '見本の一覧', packFilterLabel: 'パックで絞り込む', catFilterLabel: 'カテゴリで絞り込む',
@@ -82,7 +82,7 @@
       installSkillP: 'Run this in a terminal. After that, say "open the motion-prompt library" to your AI and this gallery opens. Pick what you want and press "Send to AI".',
       installPromptH: 'Install with a prompt',
       installPromptP: 'Paste the text below into Claude Code or Codex. The AI installs the skill and tells you how to use it.',
-      installPrompt: 'Read https://github.com/showheyohtaki/motion-prompt and install the motion-prompt skill in this environment. When it is installed, tell me how to use it in three lines.',
+      installPrompt: 'Read https://github.com/ecafe8/motion-prompt and install the motion-prompt skill in this environment. When it is installed, tell me how to use it in three lines.',
       copy: 'Copy', copied: 'Copied', copyFailed: 'Could not copy',
       copyCmdLabel: 'Copy the install command', copyInstallLabel: 'Copy the install prompt',
       galleryH: 'Gallery', packFilterLabel: 'Filter by pack', catFilterLabel: 'Filter by category',
@@ -130,6 +130,66 @@
       outDemo: 'Demo', outSpec: 'Spec and code', outNote: 'Note',
       outEnd: 'The get command of the motion-prompt skill returns the full spec (without the skill, read the "Spec and code" URL on each line).',
     },
+    'zh-Hans': {
+      title: 'Motion Prompt —— 向 AI 提需求时使用的「名称」库',
+      skip: '跳到示例列表', navLabel: '站内', navHow: '用法', navFound: '案例', langLabel: '语言',
+      themeToDark: '切换到深色模式', themeToLight: '切换到浅色模式',
+      eyebrow: '向 AI 提需求时使用的「名称」库',
+      h1: '致指挥 AI 的<wbr>创意总监',
+      lead: '动态图形、运镜、UI 组件、落地页与网站效果、照片表现、画风、幻灯片图表的名称共{n}个,均附动态示例。复制提示词,即可连同动效规格与参考实现一起交给 AI。',
+      factMoves: '名称', factPacks: '包', factLicense: '许可证',
+      installSkillH: '以技能安装',
+      installSkillP: '在终端运行。安装后对 AI 说「打开 motion-prompt 库」,即可打开本画廊。勾选想要的效果并按「发给 AI」,选择就会送达 AI。',
+      installPromptH: '以提示词安装',
+      installPromptP: '把下面这段话粘贴到 Claude Code 或 Codex,AI 会安装技能并告诉你用法。',
+      installPrompt: '阅读 https://github.com/ecafe8/motion-prompt ,把 motion-prompt 技能安装到当前环境。装好后用三行告诉我用法。',
+      copy: '复制', copied: '已复制', copyFailed: '复制失败',
+      copyCmdLabel: '复制安装命令', copyInstallLabel: '复制安装提示词',
+      galleryH: '示例列表', packFilterLabel: '按包筛选', catFilterLabel: '按分类筛选',
+      all: '全部', allIn: '本包全部',
+      searchLabel: '搜索示例', searchPh: '名称、编号或标签',
+      pause: '暂停', play: '播放', pauseLabel: '暂停全部示例', playLabel: '播放全部示例',
+      count: '{n}个', countOf: '{n}个(共{total}个)',
+      empty: '没有找到。换个词或编号试试。',
+      openLabel: '打开 #{id} {name} 的详情', loadFailed: '加载失败',
+      howH: '用法',
+      s1h: '让 AI 打开库', s1p: '对安装了 motion-prompt 技能的 AI 说「打开 motion-prompt 库」,本画廊会在浏览器中打开。',
+      s2h: '边看边选', s2p: '在想要的示例上按「选择」,可以选任意多个。选中的内容排在屏幕下方,还可以写一句备注,如「用于片头标题」。',
+      s3h: '发给 AI,再提需求', s3p: '按「发给 AI」,选择就会送达 AI。接着说「把这条视频的片头改成这样」。该按钮在 AI 打开库时才会出现。',
+      skillH: '可以这样说',
+      skillP: '不需要记住名称或编号。不确定时,像查字典一样让 AI 把库打开。',
+      say1: '打开 motion-prompt 库',
+      say2: '有哪些运镜?给我看列表',
+      say3: '(发送选择之后)把这条视频的片头改成这样',
+      altH: '没有技能、或已知编号时',
+      altP1: '对没装技能的 AI,粘贴屏幕下方「复制所选」生成的文字,其中包含示例与规格 URL。只选一个时,也可以用详情里的「复制提示词」。',
+      altP2: '知道编号的话,也可以直接说:「用 motion-prompt 的 #012 和 #045」。',
+      implH: '关于参考实现',
+      implP: '所有示例都是仅凭时间决定画面的 Canvas 2D 函数,不依赖外部库。可以逐帧绘制,因此也能用于视频渲染。',
+      author: '作者', authorName: 'Shohei Ohtaki(大滝昇平)',
+      thanks1: '「动态示例 + 可复制提示词」的形式受', thanks2: '启发,特此致谢。',
+      whyLink: '创作初衷', makeLink: '为自己的领域和语言制作一份', addLink: '补充你所在领域的名称', listLink: '名称列表(GitHub)',
+      removeP1: '删除或更正收录内容,请通过', removeLink: 'GitHub Issue 表单', removeP2: '提出,确认后我们会尽快处理。',
+      dAsk: '向 AI 提需求的示例',
+      ownP: '这里只是示例。你也可以为自己的领域、自己的语言制作同样的名称示例。', ownLink: '制作方法与提示词(make-your-own)',
+      langsP: '名称列表另有西班牙语、中文(简体・繁体)版本。', langsLink: '五语列表(GitHub)',
+      dSpec: '动效规格', dUse: '适用场景', tagsLabel: '标签', promptLabel: '将被复制的提示词',
+      copyPrompt: '复制提示词', copyCode: '复制代码', showCode: '查看代码',
+      prev: '上一个名称', next: '下一个名称', close: '关闭',
+      kitLink: '共享辅助代码(kit/{pack}.js)', txtLink: '带规格的代码({id}.txt)',
+      codeLoading: '加载中…', codeFailed: '代码加载失败。',
+      size: '{w}×{h}px・循环{c}秒',
+      pick: '选择', picked: '已选', pickLabel: '选择 #{id} {name}', unpickLabel: '取消 #{id} {name}',
+      trayCount: '已选 {n}个', trayWait: 'AI 正在等待。选好后按「发给 AI」。',
+      trayEmpty: '在示例上按「选择」,就会排在这里。',
+      noteLabel: '备注(可选)', notePh: '例:用于片头标题',
+      send: '发给 AI', sending: '正在发给 AI…', copyPicked: '复制所选', shareUrl: '复制本次选择的链接', clearAll: '全部取消',
+      pickedLive: '已选择 #{id} {name},共{n}个。', unpickedLive: '已取消 #{id} {name},共{n}个。',
+      clearedLive: '已取消全部选择。',
+      outIntro: '我在 motion-prompt 画廊选了以下{n}个,请用它们进行编辑。',
+      outDemo: '示例', outSpec: '规格与代码', outNote: '备注',
+      outEnd: '完整规格可用 motion-prompt 技能的 get 命令获取(没装技能时,请阅读每行「规格与代码」的 URL)。',
+    },
   };
 
   // ------------------------------------------------------------------ state
@@ -140,7 +200,7 @@
   var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
   var darkQuery = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : { matches: false };
   var state = {
-    lang: root.lang === 'en' ? 'en' : 'ja',
+    lang: ['ja', 'en', 'zh-Hans'].indexOf(root.lang) >= 0 ? root.lang : 'ja',
     pack: 'all', cat: 'all', q: '',
     playing: !reduceMotion.matches,
     open: null,           // id shown in the detail view
@@ -160,8 +220,8 @@
     return s;
   }
   function names(el) {
-    var ja = state.lang === 'ja';
-    return { main: ja ? el.name.ja : el.name.en, sub: ja ? el.name.en : el.name.ja };
+    var l = state.lang;
+    return { main: el.name[l] || el.name.en, sub: l === 'en' ? el.name.ja : el.name.en };
   }
   function h(tag, attrs, kids) {
     var n = document.createElement(tag);
@@ -315,8 +375,8 @@
   function haystack(el) {
     var p = packBy[el.pack];
     var c = p.categories.filter(function (x) { return x.slug === el.category; })[0] || {};
-    return ['#' + el.id, el.id, String(+el.id), el.slug, el.pack, el.name.ja, el.name.en, el.meaning ? el.meaning.ja + ' ' + el.meaning.en : '', el.summary.ja, el.summary.en,
-      el.tags.join(' '), p.title.ja, p.title.en, c.ja || '', c.en || ''].join(' ').toLowerCase();
+    return ['#' + el.id, el.id, String(+el.id), el.slug, el.pack, el.name.ja, el.name.en, el.name['zh-Hans'] || '', el.meaning ? el.meaning.ja + ' ' + el.meaning.en + ' ' + (el.meaning['zh-Hans'] || '') : '', el.summary.ja, el.summary.en,
+      el.tags.join(' '), p.title.ja, p.title.en, p.title['zh-Hans'] || '', c.ja || '', c.en || '', c['zh-Hans'] || ''].join(' ').toLowerCase();
   }
   function matches(el) {
     if (state.pack !== 'all' && state.pack.split(',').indexOf(el.pack) < 0) return false; // one pack, or several joined by commas (camera,camera2)
@@ -552,7 +612,7 @@
   // ------------------------------------------------------------------ picks (choose → copy, share, or send to the waiting agent)
   // The "pick" command of the skill opens this page with ?cb=http://127.0.0.1:<port>/?t=<token>. "Send to AI" then
   // navigates the whole tab there (a top-level GET, not fetch: an https page may not fetch from 127.0.0.1).
-  var SITE = CAT.site || 'https://showheyohtaki.github.io/motion-prompt/';
+  var SITE = CAT.site || 'https://ecafe8.github.io/motion-prompt/';
   var PICK_KEY = 'mp-pick', PICK_CB_KEY = 'mp-pick-cb', NOTE_MAX = 300;
   var CHECK_SVG = '<svg viewBox="0 0 16 16" width="14" height="14"><path d="M3.5 8.4l3 3 6-6.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
   var X_SVG = '<svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>';
@@ -671,7 +731,7 @@
     var lang = state.lang, lines = [t('outIntro', { n: state.picks.length }), ''];
     state.picks.forEach(function (id, i) {
       var nm = names(elBy[id]);
-      var sub = nm.sub && nm.sub !== nm.main ? (lang === 'ja' ? '（' + nm.sub + '）' : ' (' + nm.sub + ')') : '';
+      var sub = nm.sub && nm.sub !== nm.main ? (lang === 'en' ? ' (' + nm.sub + ')' : '（' + nm.sub + '）') : '';
       lines.push((i + 1) + '. #' + id + ' ' + nm.main + sub);
       lines.push('   ' + t('outDemo') + ': ' + SITE + '#' + id);
       lines.push('   ' + t('outSpec') + ': ' + SITE + 'api/v1/' + lang + '/e/' + id + '.txt');
@@ -730,7 +790,7 @@
     $('#fact-count').textContent = CAT.count;
     $('#fact-packs').textContent = CAT.packs.length;
     $('#tsv-link').href = 'api/v1/' + lang + '/catalog.tsv';
-    $$('[data-href-' + lang + ']').forEach(function (a) { a.href = a.getAttribute('data-href-' + lang); });
+    $$('[data-href-ja]').forEach(function (a) { a.href = a.getAttribute('data-href-' + lang) || a.getAttribute('data-href-en') || a.getAttribute('data-href-ja'); });
     $('#d-prev').setAttribute('aria-label', t('prev'));
     $('#d-next').setAttribute('aria-label', t('next'));
     $('#d-close').setAttribute('aria-label', t('close'));

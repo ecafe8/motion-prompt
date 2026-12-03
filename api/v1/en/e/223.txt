@@ -1,4 +1,4 @@
-// Motion Prompt #223 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#223
+// Motion Prompt #223 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#223
 //
 // Cycle diagram / サイクル図
 // Pack: diagram (Diagrams and charts for slides) · element 07 · Category: Diagrams that organize ideas
@@ -11,8 +11,8 @@
 // When to use it: To show a process that returns to the start and keeps repeating, such as PDCA.
 // Tags: cycle, cycle diagram, loop, pdca, circular process, ring, iteration
 // Size: 539x208 px · Cycle: 4.7 s
-// Needs: kit diagram -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/diagram.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#223
+// Needs: kit diagram -> https://ecafe8.github.io/motion-prompt/api/v1/kit/diagram.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#223
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

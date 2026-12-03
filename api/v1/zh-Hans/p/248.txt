@@ -1,0 +1,16 @@
+请使用「无限画布（Infinite canvas）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #248
+
+含义: 向任意方向拖动浏览，没有尽头
+示例展示: Project tiles sit on a grid; grabbing and dragging moves the whole wall up-left or left. However far it goes there is no edge; the same arrangement keeps coming back.
+规格:
+- A 511 × 170 viewport. Tile grid: 96 across, 84 down, every other row shifted by 48 px; tiles come in three sizes (74 × 58, 64 × 52, 70 × 46). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Two drags: 288 px left and 168 px up over 0.3–1.9 s, then 288 px left over 2.5–4.2 s (bulging 14 px vertically on the way); cubic ease-in-out.
+- Tile art and size repeat every 6 × 2 cells. One pass moves exactly a multiple of that (576 × 168), so there is no seam.
+- While grabbing, the round handle shows a ring; after letting go it moves back to where the next drag starts. A 24 px grid moves along behind.
+- #091 Infinite scroll loads more content downward; an infinite canvas lets you move around a 2D surface in any direction.
+适用场景: Use it for portfolios or exhibitions with many pieces, when browsing should feel like exploring.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/248.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

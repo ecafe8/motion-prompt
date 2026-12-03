@@ -11,6 +11,6 @@ Spec:
 - #156 Text roll on hover rolls letters over and #129 Text scramble swaps random letters; a split-flap display shows the split tiles physically falling.
 When to use it: Use it for travel, events or countdowns, to change places, times or numbers with a mechanical feel.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/255.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/255.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

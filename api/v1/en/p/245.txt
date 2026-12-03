@@ -11,6 +11,6 @@ Spec:
 - #075 Sticky header only stays on top and #149 Hide-on-scroll header hides on the way down; a shrinking header stays and changes its shape and size.
 When to use it: Use it when a large hero should have room at first, but the navigation should stay at hand in a compact form.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/245.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/245.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

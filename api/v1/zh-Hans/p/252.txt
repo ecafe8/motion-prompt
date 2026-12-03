@@ -1,0 +1,16 @@
+请使用「流体模拟（Fluid simulation）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #252
+
+含义: 光标搅起旋转的彩色烟雾
+示例展示: Moving the cursor over a pale page releases smoke in several shades of blue along its path, which swirls, spreads and fades.
+规格:
+- A 511 × 170 viewport on a pale blue ground (#F1F5FF). One pass takes 4.7 s (twice per 9.4 s pack cycle). The picture is computed on a 128 × 43 grid and stretched smoothly.
+- The cursor moves in a figure eight: x = 255 + 170·sin(2πt/4.7), y = 86 + 48·sin(4πt/4.7). Every 0.1175 s a smoke puff is released there, cycling through blue, mid blue, blue, light blue and mid blue.
+- Puffs live 1.4 s: radius 12 + 30 × age, strength exp(−2.1 × age) (0 → 1 over the first 0.1 s). Their centers drift outward in a spiral at 26 px/s and rise at 10 px/s.
+- Each cell sums the weights e = strength × exp(−distance² / radius²) and moves from the ground color toward the weighted average color of the puffs by min(1, Σe × 1.6). Cell coordinates are warped with sin and cos (7 px and 6 px) to make it flow.
+- A real fluid simulation solves a velocity field every frame; this sample replaces it with a function of time. #013 Liquid motion is a shape moving softly; here colored smoke mixes.
+适用场景: Use it on music, art or tech landing pages where touching the hero should be the fun part.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/252.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

@@ -1,4 +1,4 @@
-// Motion Prompt #194 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#194
+// Motion Prompt #194 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#194
 //
 // 油絵（厚塗り） / Impasto oil painting
 // パック: artstyle (画像生成で使う画風の名前) · element 02 · カテゴリ: 絵画・版画
@@ -10,8 +10,8 @@
 // 使いどころ: 重厚さや手仕事の力強さを出したいポスター・アート作品に。
 // タグ: impasto, oil painting, thick paint, brush strokes, palette knife, painting
 // サイズ: 539x208 px · 1周: 4.7 s
-// Needs: kit artstyle -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/artstyle.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#194
+// Needs: kit artstyle -> https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#194
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

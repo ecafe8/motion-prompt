@@ -11,6 +11,6 @@ Spec:
 - A "frame 004 / 36" readout and the progress line follow f; the scrollbar on the right follows the scroll.
 When to use it: Use it to show a product all the way round, or to let the scroll drive a video-like sequence as on Apple product pages.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/242.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/242.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

@@ -1,4 +1,4 @@
-// Motion Prompt #257 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#257
+// Motion Prompt #257 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#257
 //
 // リキッドグラス / Liquid glass
 // パック: lp3 (LP・Webサイトの演出 第3弾) · element 17 · カテゴリ: 背景・質感
@@ -12,8 +12,8 @@
 // 使いどころ: ナビゲーション・タブ・ボタンなど、写真や色の上に重ねる部品を、軽く新しく見せたいときに。
 // タグ: liquid-glass, glass, refraction, lens, navbar, apple
 // サイズ: 539x208 px · 1周: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#257
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#257
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

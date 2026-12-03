@@ -1,0 +1,17 @@
+请使用「穿越镜头（Fly-through）」,「镜头运动与转场（第 2 弹）」中的一个名称。
+Motion Prompt #176
+
+含义: 穿过窗户或门进入下一个空间
+示例展示: The camera flies toward a wall with a window, passes through the opening and comes out into the place beyond.
+规格:
+- Camera: moves forward 0 m → 12.5 m (height 1.3 m, direction fixed); a wall with a window stands 8 m ahead and the camera passes through it
+- Timing: 0.5 s to 3.6 s (3.1 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+- Wall: a pale grey plane 80 m wide and 14 m tall with a window 2.4 m wide and 2.2 m tall (sill at 0.15 m); through it a person (0.3 m right, 14.5 m away), trees, buildings and mountains are visible
+- Pass-through: the wall stops being drawn 0.25 m in front of the camera; by then the window edge is outside the frame (half-width about 1580 px), so it vanishes unseen
+- After the pass the place beyond fills the frame and the camera closes to 2 m from the person (#035 FPV drone shot keeps weaving between trees)
+- Return: hold 3.6–4.2 s, then cross-fade back to the start over the last 0.5 s; top-right readout shows the distance to the window ("窓まで 8.0m" → "通過", passed)
+适用场景: To enter a building as an opening move, or to travel from one place to another in a single move.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/176.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/camera2.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

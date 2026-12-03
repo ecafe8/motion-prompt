@@ -5,7 +5,7 @@
 > 日本語の説明は [README.ja.md](README.ja.md) にあります。
 > 中文用户：所有名称一览都有简体中文和繁體中文版本，见 [`packs/`](packs/README.md)。
 > En español: todas las listas de nombres están en español en [`packs/`](packs/README.md).
-> The name lists are in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese (see [`packs/`](packs/README.md)); the gallery is in English and Japanese. For another language, give [`make-your-own/prompts/en/01-translate.md`](make-your-own/prompts/en/01-translate.md) to a coding AI.
+> The name lists are in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese (see [`packs/`](packs/README.md)); the gallery is in English, Japanese and Simplified Chinese. For another language, give [`make-your-own/prompts/en/01-translate.md`](make-your-own/prompts/en/01-translate.md) to a coding AI.
 
 A library of names for the things you ask an AI to make. Each name comes with a moving sample, a one-line meaning and an example of how to ask for it. Eleven sets are in it now, 24 names each and 264 in all: motion-graphics moves (`motion`), camera moves (`camera`), UI component names (`ui`), landing page and web effects (`lp`), photo looks, lighting and styles (`photo`), motion-graphics moves, part 2 (`motion2`), landing page and web effects, part 2 (`lp2`), camera moves and transitions, part 2 (`camera2`), art styles for image generation (`artstyle`), diagrams and charts for slides (`diagram`), and landing page and web effects, part 3 (`lp3`). It also comes with the prompts to make the same kind of library for your own field, in your own language.
 
@@ -13,9 +13,9 @@ A library of names for the things you ask an AI to make. Each name comes with a 
 |---|---|
 | ![Motion graphics names 01–08](assets/preview-motion.gif) | ![Camera move names 01–08](assets/preview-camera.gif) |
 
-- Gallery (every sample, moving): https://showheyohtaki.github.io/motion-prompt/
+- Gallery (every sample, moving): https://ecafe8.github.io/motion-prompt/
 - Name lists you can read here on GitHub: [`packs/`](packs/README.md)
-- Examples from other people who share names with samples (embeds and links to their posts on X): https://showheyohtaki.github.io/motion-prompt/found.html
+- Examples from other people who share names with samples (embeds and links to their posts on X): https://ecafe8.github.io/motion-prompt/found.html
 
 ## Why I made this
 
@@ -45,7 +45,7 @@ Shohei Ohtaki
 | 217–240 | `diagram`: diagrams and charts for slides | 24 | [English](packs/diagram/README.md) · [日本語](packs/diagram/README.ja.md) · [Español](packs/diagram/README.es.md) · [简体中文](packs/diagram/README.zh-Hans.md) · [繁體中文](packs/diagram/README.zh-Hant.md) |
 | 241–264 | `lp3`: landing page and web effects, part 3 | 24 | [English](packs/lp3/README.md) · [日本語](packs/lp3/README.ja.md) · [Español](packs/lp3/README.es.md) · [简体中文](packs/lp3/README.zh-Hans.md) · [繁體中文](packs/lp3/README.zh-Hant.md) |
 
-Each list gives the number, the name, what it means and an example of how to ask an AI for it, in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese. The same names move in the [gallery](https://showheyohtaki.github.io/motion-prompt/).
+Each list gives the number, the name, what it means and an example of how to ask an AI for it, in English, Japanese, Spanish, Simplified Chinese and Traditional Chinese. The same names move in the [gallery](https://ecafe8.github.io/motion-prompt/).
 
 Each pack has its own look. The motion and motion2 packs are dark navy with four colors. The camera and camera2 packs are light gray with one blue. The ui pack is warm off-white with black and one blue, and a cursor sets each part moving. The lp and lp2 packs draw a white browser window on a pale gray desk, with a vermilion accent and blue for the pictures on the page. The lp3 pack keeps the same browser window, drawn in the light gray and one blue of the camera packs. The photo pack has no shared palette: each card is painted in the colors of its own scene, and the effect fades in and back out so you can compare. The artstyle pack is the one pack with pictures instead of drawings: the same base sketch was given to an image model and redrawn in each style, and a diagonal wipe turns the sketch into the style. The diagram pack draws on pale gray in flat grays and three blues, and each card builds its diagram or chart piece by piece, holds it, and clears it again. That is on purpose. What a pack has to get right is the names, not a house style.
 
@@ -56,7 +56,7 @@ Each pack has its own look. The motion and motion2 packs are dark navy with four
 With the `motion-prompt` skill installed in Claude Code or Codex, asking is enough to open this gallery. You do not need to remember names or numbers. When you are not sure what something is called, have the library opened, the way you would look a word up in a dictionary.
 
 ```sh
-npx skills add showheyohtaki/motion-prompt
+npx skills add ecafe8/motion-prompt
 ```
 
 1. Ask your AI:
@@ -138,19 +138,19 @@ Node.js 18 or later is required.
 **With a prompt.** Paste this into Claude Code or Codex:
 
 ```text
-Read https://github.com/showheyohtaki/motion-prompt and install the motion-prompt skill in this environment. When it is installed, tell me how to use it in three lines.
+Read https://github.com/ecafe8/motion-prompt and install the motion-prompt skill in this environment. When it is installed, tell me how to use it in three lines.
 ```
 
 **With a command.** This uses the `skills` installer, which works with Claude Code, Codex and other agents that read Agent Skills:
 
 ```sh
-npx skills add showheyohtaki/motion-prompt
+npx skills add ecafe8/motion-prompt
 ```
 
 **As a Claude Code plugin.**
 
 ```text
-/plugin marketplace add showheyohtaki/motion-prompt
+/plugin marketplace add ecafe8/motion-prompt
 /plugin install motion-prompt@motion-prompt
 ```
 
@@ -170,11 +170,11 @@ This section is for an AI agent that received the prompt in "With a prompt".
 1. Check that Node.js 18 or later is available with `node --version`.
 2. In the user's project folder, run the command below. If it asks which agent to install for, choose the one you are.
    ```sh
-   npx skills add showheyohtaki/motion-prompt -y
+   npx skills add ecafe8/motion-prompt -y
    ```
 3. If step 2 is not possible, fetch the repository and copy the folder. Copy to `.claude/skills/` if you are Claude Code and to `.agents/skills/` otherwise (or to `~/.claude/skills/` or `~/.agents/skills/` for all projects).
    ```sh
-   git clone --depth 1 https://github.com/showheyohtaki/motion-prompt.git /tmp/motion-prompt
+   git clone --depth 1 https://github.com/ecafe8/motion-prompt.git /tmp/motion-prompt
    mkdir -p .claude/skills
    cp -R /tmp/motion-prompt/skills/motion-prompt .claude/skills/
    ```
@@ -219,9 +219,10 @@ Three files make up the skill: the instructions (`SKILL.md`), notes on moving an
 
 The script makes GET requests for the text files below and nothing else. Nothing from your project is uploaded. `pick` also opens a temporary listener on your own machine (127.0.0.1) that receives only the numbers and note sent by "Send to AI" in the gallery.
 
-1. `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`
-2. if that is unreachable: `https://showheyohtaki.github.io/motion-prompt/api/v1/`
-3. then: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
+1. `https://ecafe8.github.io/motion-prompt/api/v1/`
+2. if that is unreachable: `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`
+3. then upstream: `https://showheyohtaki.github.io/motion-prompt/api/v1/`
+4. finally: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
 
 | File | Contents |
 |---|---|
@@ -242,7 +243,7 @@ If you clone this whole repository, the CLI reads the local `api/v1` first and n
 ### Run the gallery yourself
 
 ```sh
-git clone https://github.com/showheyohtaki/motion-prompt.git
+git clone https://github.com/ecafe8/motion-prompt.git
 cd motion-prompt
 python3 -m http.server 8000
 ```
@@ -255,7 +256,7 @@ Open `http://localhost:8000/` to see the gallery (`index.html`). In a clone, `no
 
 Commercial use is allowed, for the code, the videos and the images. When you use an element's code, keep its first line (`// Motion Prompt #ID · MIT License (c) 2026 Shohei Ohtaki · …`).
 
-To ask for something to be removed or corrected, use the [removal or correction form](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml). We act on it as soon as the request is confirmed.
+To ask for something to be removed or corrected, use the [removal or correction form](https://github.com/ecafe8/motion-prompt/issues/new?template=3-removal.yml). We act on it as soon as the request is confirmed.
 
 ## Acknowledgements
 

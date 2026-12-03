@@ -1,0 +1,16 @@
+请使用「半色调（Halftone）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #263
+
+含义: 用网点的大小呈现画面
+示例展示: On a pale blue page, a sun in blue dots and waves in mid-blue dots. As the sun moves and the waves flow, the dots grow and shrink and the shapes appear to move.
+规格:
+- A 511 × 170 viewport on pale blue (#F1F5FF), with the heading POP / PRINT on the left. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- The source picture (0–1): sun = 1.15 − distance/70 (center x = 360 + 20·sin a, y = 70 − 10·cos a); waves go 0 → 1 over 40 px below the line 118 + 12·sin(0.028x − a) + 6·sin(0.06x + 2a). a = 2πt/4.7.
+- Dots on an 8 px grid with radius 8 × 0.58 × √brightness (up to about 4.6 px). The sun is screened in blue #2F6BEB at 15°, the waves in mid blue #9DB8F6 at 75° and their overlap in blue at 45°, combined with multiply.
+- At the left edge (x = 180–250) the dots shrink to blend in.
+- Unlike #197 Pointillism (an art style of painted dots), halftone uses a regular print grid and turns brightness into dot size.
+适用场景: Use it in pop, retro or magazine-style designs to give photos and illustrations a printed feel.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/263.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

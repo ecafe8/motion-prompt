@@ -1,0 +1,16 @@
+请使用「POV 镜头（POV shot）」,「镜头运动与转场（第 2 弹）」中的一个名称。
+Motion Prompt #179
+
+含义: 以角色的视线观看
+示例展示: Seen through a character's eyes: the walking sway and the hands at the bottom say first person, and the person ahead waves at you.
+规格:
+- Camera: walks forward 0 m → 3.2 m at the character's eye height of 1.6 m; 0.3 s to 4.2 s (3.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+- Walking sway: height ±3 cm (6 cycles per 4.7 s), roll ±0.008 rad (3 cycles), added only while moving
+- Hands: blue rounded hands at both bottom corners (±178 px from centre), a white phone in the right one; they move with the body, so the hands stay still and the world sways
+- The other person, 7.5 m ahead, raises both arms and waves only from 1.6 s to 3.4 s (looking at you); two posts in the foreground
+- Return: cross-fade back to the start over the last 0.5 s (one pass = 4.7 s); top-right readout shows "POV"
+适用场景: To put the viewer in the character's place, or for a game-like or VR-like feel.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/179.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/camera2.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

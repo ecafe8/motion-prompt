@@ -11,6 +11,6 @@ Spec:
 - Unlike glassmorphism (frosted blur), it does not blur: it bends like a lens. It is also the name of the design language Apple announced in 2025.
 When to use it: Use it for navigation, tabs or buttons that float over photos and color, to make them feel light and current.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/257.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/257.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

@@ -1,0 +1,16 @@
+请使用「树影光斑（Dappled light）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #261
+
+含义: 叶影和阳光在墙上摇曳
+示例展示: Slanted white window light falls on a pale gray to pale blue wall and blurred leaf shadows sway slowly across it, with a heading and a vase in front.
+规格:
+- A 511 × 170 viewport; the wall goes #F1F0EE → #F1F5FF. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Sunlight: a trapezoid (top edge 170–470, bottom edge 60–380) filled with a white gradient (opacity 0–0.95) in screen.
+- Leaf shadows: three branches (230 long) with five or six pairs of leaves (17 × 7 ellipses). Branches sway ±0.06 rad and leaves ±0.22 rad, at 2πt/4.7 and twice that, each with its own phase.
+- The shadows are drawn offscreen in blue (#2F6BEB), blurred 4.5 px and laid over at 0.3 opacity. Blue rather than gray shadows keep a bright palette looking sunlit.
+- With photos, a PNG or video of real branches can be laid over instead.
+适用场景: Use it behind ceramics, furniture, skincare or cafe sites that should feel calm and naturally lit.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/261.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

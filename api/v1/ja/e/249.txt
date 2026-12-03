@@ -1,4 +1,4 @@
-// Motion Prompt #249 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#249
+// Motion Prompt #249 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#249
 //
 // ドック風メニュー / Dock magnification
 // パック: lp3 (LP・Webサイトの演出 第3弾) · element 09 · カテゴリ: 触れると反応する
@@ -12,8 +12,8 @@
 // 使いどころ: アプリやサービスへのリンクを横一列に並べるメニューを、触って楽しくしたいときに。
 // タグ: dock, magnification, macos, hover, menu, icons
 // サイズ: 539x208 px · 1周: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#249
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#249
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

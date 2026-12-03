@@ -8,9 +8,9 @@ AIに何かを作ってもらうときに使う「名前」のライブラリで
 |---|---|
 | ![モーショングラフィックスの名前 01–08](assets/preview-motion.gif) | ![カメラワークの名前 01–08](assets/preview-camera.gif) |
 
-- ギャラリー（全部の見本が動きます）: https://showheyohtaki.github.io/motion-prompt/
+- ギャラリー（全部の見本が動きます）: https://ecafe8.github.io/motion-prompt/
 - GitHub の上でそのまま読める名前の一覧: [`packs/`](packs/README.md)
-- 名前と見本を公開しているほかの人たちの事例（X のポストの埋め込みとリンク）: https://showheyohtaki.github.io/motion-prompt/found.html
+- 名前と見本を公開しているほかの人たちの事例（X のポストの埋め込みとリンク）: https://ecafe8.github.io/motion-prompt/found.html
 
 ## なぜ作ったか
 
@@ -40,7 +40,7 @@ AIに何かを作ってもらうときに使う「名前」のライブラリで
 | 217–240 | `diagram`: 資料で使う図解・グラフの名前 | 24 | [日本語](packs/diagram/README.ja.md) · [English](packs/diagram/README.md) · [Español](packs/diagram/README.es.md) · [简体中文](packs/diagram/README.zh-Hans.md) · [繁體中文](packs/diagram/README.zh-Hant.md) |
 | 241–264 | `lp3`: LP・Webサイトの演出 第3弾 | 24 | [日本語](packs/lp3/README.ja.md) · [English](packs/lp3/README.md) · [Español](packs/lp3/README.es.md) · [简体中文](packs/lp3/README.zh-Hans.md) · [繁體中文](packs/lp3/README.zh-Hant.md) |
 
-一覧には、番号・名前・英語名・一言の意味・AIへの頼み方の例が並んでいます。一覧は日本語・英語・スペイン語・中国語（簡体字・繁体字）で読めます（ギャラリーの画面は日本語と英語）。同じ名前が[ギャラリー](https://showheyohtaki.github.io/motion-prompt/)で動きます。
+一覧には、番号・名前・英語名・一言の意味・AIへの頼み方の例が並んでいます。一覧は日本語・英語・スペイン語・中国語（簡体字・繁体字）で読めます（ギャラリーの画面は日本語と英語）。同じ名前が[ギャラリー](https://ecafe8.github.io/motion-prompt/)で動きます。
 
 パックごとに見た目が違います。モーショングラフィックス（第1弾・第2弾）は濃紺に4色、カメラワーク（第1弾・第2弾）は薄いグレーに青1色です。UIパーツは温かみのある白に黒と青1色で、カーソルが触れると部品が動きます。LP・Webサイトの演出（第1弾・第2弾）は、薄いグレーの机の上に白いブラウザの窓を描き、差し色は朱、ページの中の写真には青を使います。第3弾は同じブラウザの窓を、カメラワークと同じ薄いグレーに青1色で描いています。写真の表現には共通の色がなく、カードごとにその場面の色で描き、効果がかかっては戻るので前後を見比べられます。画風の名前だけは図形で描かず、同じ下絵を画像生成AIに渡してそれぞれの画風で描き直させた画像を使い、下絵から斜めのワイプで切り替えています。図解・グラフの名前は、薄いグレーの地にグレーと3段の青だけの平面で、図やグラフが少しずつ組み上がり、止まってから消えます。わざとそうしています。パックがそろえるべきなのは名前であって、決まった見た目ではありません。
 
@@ -51,7 +51,7 @@ AIに何かを作ってもらうときに使う「名前」のライブラリで
 Claude Code や Codex に `motion-prompt` スキルを入れると、AIに頼むだけでこのギャラリーが開きます。名前や番号を覚えていなくてかまいません。分からないときに、辞書を引くように出してもらう使い方です。
 
 ```sh
-npx skills add showheyohtaki/motion-prompt
+npx skills add ecafe8/motion-prompt
 ```
 
 1. AIに頼みます。
@@ -133,19 +133,19 @@ Node.js 18 以上が必要です。
 **プロンプトで入れる。** Claude Code や Codex に、次の文を貼ります。
 
 ```text
-https://github.com/showheyohtaki/motion-prompt を読んで、motion-prompt スキルをこの環境に入れてください。入れたら、使い方を3行で教えてください。
+https://github.com/ecafe8/motion-prompt を読んで、motion-prompt スキルをこの環境に入れてください。入れたら、使い方を3行で教えてください。
 ```
 
 **コマンドで入れる。** Agent Skills に対応したエージェント（Claude Code、Codex など）で使えます。
 
 ```sh
-npx skills add showheyohtaki/motion-prompt
+npx skills add ecafe8/motion-prompt
 ```
 
 **Claude Code のプラグインとして入れる。**
 
 ```text
-/plugin marketplace add showheyohtaki/motion-prompt
+/plugin marketplace add ecafe8/motion-prompt
 /plugin install motion-prompt@motion-prompt
 ```
 
@@ -165,11 +165,11 @@ npx skills add showheyohtaki/motion-prompt
 1. `node --version` で Node.js 18 以上が使えることを確かめます。
 2. 利用者のプロジェクトのフォルダで、次を実行します。どのエージェントに入れるか聞かれたら、いま動いている自分自身を選びます。
    ```sh
-   npx skills add showheyohtaki/motion-prompt -y
+   npx skills add ecafe8/motion-prompt -y
    ```
 3. 2 が使えない場合は、リポジトリを取得してフォルダをコピーします。コピー先は、自分が Claude Code なら `.claude/skills/`、それ以外なら `.agents/skills/` です（全プロジェクトで使うなら `~/.claude/skills/` または `~/.agents/skills/`）。
    ```sh
-   git clone --depth 1 https://github.com/showheyohtaki/motion-prompt.git /tmp/motion-prompt
+   git clone --depth 1 https://github.com/ecafe8/motion-prompt.git /tmp/motion-prompt
    mkdir -p .claude/skills
    cp -R /tmp/motion-prompt/skills/motion-prompt .claude/skills/
    ```
@@ -217,9 +217,10 @@ AI は次の順に進めます。
 
 データは静的ファイルで、次の場所から読みます。CLI はこれらを取得するだけで、あなたのプロジェクトの情報を送信しません。`pick` は手元（127.0.0.1）に一時的な受け口を開き、ギャラリーの「AIに渡す」から、選んだ番号とメモだけを受け取ります。
 
-1. `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`
-2. 1 に届かないとき: `https://showheyohtaki.github.io/motion-prompt/api/v1/`
-3. さらに届かないとき: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
+1. `https://ecafe8.github.io/motion-prompt/api/v1/`
+2. 1 に届かないとき: `https://raw.githubusercontent.com/ecafe8/motion-prompt/main/api/v1/`
+3. さらに上流: `https://showheyohtaki.github.io/motion-prompt/api/v1/`
+4. それでも届かないとき: `https://raw.githubusercontent.com/showheyohtaki/motion-prompt/main/api/v1/`
 
 | ファイル | 内容 |
 |---|---|
@@ -240,7 +241,7 @@ AI は次の順に進めます。
 ### ギャラリーを手元で動かす
 
 ```sh
-git clone https://github.com/showheyohtaki/motion-prompt.git
+git clone https://github.com/ecafe8/motion-prompt.git
 cd motion-prompt
 python3 -m http.server 8000
 ```
@@ -253,7 +254,7 @@ python3 -m http.server 8000
 
 コード・動画・画像とも、商用の制作に使えます。要素のコードを使うときは、先頭の 1 行（`// Motion Prompt #ID · MIT License (c) 2026 Shohei Ohtaki · …`）を残してください。
 
-掲載の削除・訂正の依頼は [Issue のフォーム](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml) から受け付けます。確認後、すみやかに対応します。
+掲載の削除・訂正の依頼は [Issue のフォーム](https://github.com/ecafe8/motion-prompt/issues/new?template=3-removal.yml) から受け付けます。確認後、すみやかに対応します。
 
 ## 謝辞
 

@@ -1,0 +1,15 @@
+请使用「滚动文字显现（Scroll text reveal）」,「落地页与网页效果（第 2 弹）」中的一个名称。
+Motion Prompt #146
+
+含义: 随着阅读，文字逐字变深
+示例展示: A light gray headline darkens one character at a time from the top left as the page scrolls, and fades back from the end when scrolling up.
+规格:
+- A 511 × 168 viewport. Scroll progress p: 0→1 over 0.3–2.6 s, 1→0 over 3.2–4.4 s (cubic ease-in-out). The page moves up by p × 40 px. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- A three-line headline, 24 characters in all (27 px, weight 800, 38 px line height), all light gray (#D6DBE4) at the start.
+- Character n (counting from 0) has darkness clamp(p × 26 − n): each character takes 1/26 of the progress to reach the text color (#1C2333), in step with the scroll.
+- Scrolling back fades them from the last character by the same formula. The body-text bars and the scrollbar thumb move with the page.
+适用场景: Use it on a short statement, such as a concept or a message from the founder, that should be read slowly.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/146.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp2.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

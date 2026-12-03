@@ -1,4 +1,4 @@
-// Motion Prompt #264 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#264
+// Motion Prompt #264 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#264
 //
 // CRT effect / CRTエフェクト
 // Pack: lp3 (Landing page & web effects, part 3) · element 24 · Category: Backgrounds & textures
@@ -12,8 +12,8 @@
 // When to use it: Use it for game, music or event announcements that should feel retro and loud.
 // Tags: crt, scanlines, retro, vhs, arcade, chromatic-aberration
 // Size: 539x208 px · Cycle: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#264
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#264
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

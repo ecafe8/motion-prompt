@@ -1,0 +1,16 @@
+请使用「滚动速度倾斜（Velocity skew）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #243
+
+含义: 快速滚动时图片倾斜着流过
+示例展示: Three columns of images scroll up. The faster the scroll, the more the images lean; when it stops they straighten. The current angle shows at the bottom right.
+规格:
+- A 511 × 170 viewport: images of 130 × 96 (radius 8) in three columns, 120 px apart vertically. One pass takes 4.7 s (twice per 9.4 s pack cycle). Each pass moves 720 px (six rows) and lands on the same layout.
+- Scroll: +240 px over 0.25–1.25 s, +240 px over 1.95–2.55 s, +240 px over 3.25–4.45 s (cubic ease-in-out); the second move is the fast one.
+- Speed v (px/s) is taken from the difference 1/60 s before and after; the tilt is clamp(v / 130, 0, 9)°, a skewY around each image's center. As the speed drops the angle returns to 0 by the same formula.
+- Peaks (cubic ease-in-out peaks at 3× the average speed): about 720 px/s → about 5.5° on the first move, about 1200 px/s → 9° (the cap) on the second, about 600 px/s → about 4.6° on the third. A label at the bottom right shows the angle.
+- The usual build measures the scroll speed every frame, feeds it to the skew and eases back to 0 (as in the GSAP Velocity Skew demo).
+适用场景: Use it on portfolio, fashion or photo sites where a list of images should feel fast and physical.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/243.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

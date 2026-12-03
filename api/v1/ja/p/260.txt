@@ -11,6 +11,6 @@ Motion Prompt #260
 - ふつうは WebGL のシェーダーで画素ごとに計算する。波を重ねて明るい線の網を作る考え方は、本物の水の底で光が集まる所（焦線）のまね
 使いどころ: プール・海・リゾート・飲み物など、水の涼しさを感じさせたいサイトの背景に。
 
-参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://showheyohtaki.github.io/motion-prompt/api/v1/ja/e/260.txt
-共通の補助コード: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://ecafe8.github.io/motion-prompt/api/v1/ja/e/260.txt
+共通の補助コード: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 参考実装の形・タイミング・イージングの数値はそのまま使い、中の文字・色・素材だけ、いま作っている物に合わせてください。

@@ -11,6 +11,6 @@ Motion Prompt #253
 - 本物では、削った面積の割合を数え（たとえば50%）、超えたら残りを消す
 使いどころ: キャンペーン・クーポン・抽選など、結果を自分の手で開けさせたいときに。
 
-参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://showheyohtaki.github.io/motion-prompt/api/v1/ja/e/253.txt
-共通の補助コード: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://ecafe8.github.io/motion-prompt/api/v1/ja/e/253.txt
+共通の補助コード: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 参考実装の形・タイミング・イージングの数値はそのまま使い、中の文字・色・素材だけ、いま作っている物に合わせてください。

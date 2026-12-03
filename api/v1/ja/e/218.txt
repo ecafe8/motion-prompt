@@ -1,4 +1,4 @@
-// Motion Prompt #218 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#218
+// Motion Prompt #218 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#218
 //
 // 4象限マトリクス（2×2） / 2x2 matrix
 // パック: diagram (資料で使う図解・グラフの名前) · element 02 · カテゴリ: 整理する図
@@ -11,8 +11,8 @@
 // 使いどころ: 候補を2つの基準で振り分けて、狙う所（右上）を決めるとき。
 // タグ: 2x2 matrix, quadrant, four quadrants, prioritization, positioning, axes, strategy
 // サイズ: 539x208 px · 1周: 4.7 s
-// Needs: kit diagram -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/diagram.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#218
+// Needs: kit diagram -> https://ecafe8.github.io/motion-prompt/api/v1/kit/diagram.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#218
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

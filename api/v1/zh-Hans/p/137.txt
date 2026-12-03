@@ -1,0 +1,15 @@
+请使用「推入转场（Push transition）」,「动态图形（第 2 弹）」中的一个名称。
+Motion Prompt #137
+
+含义: 下一画面把当前画面推出
+示例展示: The next scene slides in from the side and pushes the current one out with it.
+规格:
+- Sea scene → mountain scene → sea scene, 2.35 s each. The change runs at 0.45–1.6 s of each half (1.15 s), cubic ease-in-out.
+- The two scenes stay joined and move together by the full frame width (539 px); no overlap and no fade.
+- Direction: sea→mountain moves left (the next scene enters from the right); mountain→sea moves right.
+- A navy line (width 6) marks the seam between the two scenes.
+适用场景: Use it to step through slides, photos or steps, when the change should feel continuous and moving forward.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/137.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/motion2.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

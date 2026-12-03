@@ -11,6 +11,6 @@ Spec:
 - FLIP = First (old position), Last (new position), Invert (cancel the difference with a transform), Play (animate the transform back to 0): the way to animate a layout change by its position difference.
 When to use it: Use it whenever filtering, sorting, adding or removing changes a layout, so people can see where each item went.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/256.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/256.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

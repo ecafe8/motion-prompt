@@ -1,4 +1,4 @@
-// Motion Prompt #255 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#255
+// Motion Prompt #255 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#255
 //
 // パタパタ表示 / Split-flap display
 // パック: lp3 (LP・Webサイトの演出 第3弾) · element 15 · カテゴリ: 触れると反応する
@@ -12,8 +12,8 @@
 // 使いどころ: 旅行・イベント・カウントダウンなど、行き先や時刻・数字を、機械が切り替えるような手ざわりで見せたいときに。
 // タグ: split-flap, solari, flip, departure-board, text, retro
 // サイズ: 539x208 px · 1周: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#255
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#255
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

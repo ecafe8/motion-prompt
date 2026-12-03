@@ -11,6 +11,6 @@ Motion Prompt #243
 - ふつうの作り方は、スクロールの速さを毎フレーム測って傾きに入れ、0へ戻すときは短いイージングをかける（GSAP の Velocity Skew の例と同じ）
 使いどころ: 作品・写真の一覧を勢いよく見せたい、ポートフォリオやファッションのサイトで。
 
-参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://showheyohtaki.github.io/motion-prompt/api/v1/ja/e/243.txt
-共通の補助コード: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://ecafe8.github.io/motion-prompt/api/v1/ja/e/243.txt
+共通の補助コード: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 参考実装の形・タイミング・イージングの数値はそのまま使い、中の文字・色・素材だけ、いま作っている物に合わせてください。

@@ -6,8 +6,8 @@ with a moving sample. Each element is a small, dependency-free Canvas 2D animati
 of how to ask for it, and a copyable prompt (ja/en), so people can tell Claude Code / Codex
 "use #012 and #045" or "swap this title for #005".
 
-Repo: GitHub `showheyohtaki/motion-prompt` (MIT) → GitHub Pages
-`https://showheyohtaki.github.io/motion-prompt/`. Author: 大滝昇平 / Shohei Ohtaki (@showheyohtaki).
+Repo: GitHub `ecafe8/motion-prompt` (MIT) → GitHub Pages
+`https://ecafe8.github.io/motion-prompt/`. Author: 大滝昇平 / Shohei Ohtaki (@showheyohtaki).
 No build framework. The gallery, the packs, the API and the skill are plain HTML/CSS/JS and Node 18+
 scripts with zero npm dependencies. Only `make-your-own/` (rendering your own videos) has a
 `package.json`; it needs Playwright and ffmpeg.
@@ -49,7 +49,7 @@ only if that pack is the last one; otherwise it goes into a new pack.
 ## packs/<pack>/pack.js
 
 ```js
-/* Motion Prompt · pack "<pack>" · MIT License (c) 2026 Shohei Ohtaki · https://github.com/showheyohtaki/motion-prompt */
+/* Motion Prompt · pack "<pack>" · MIT License (c) 2026 Shohei Ohtaki · https://github.com/ecafe8/motion-prompt */
 MotionPrompt.pack('<pack>', function () {
   // @kit
   // constants (CW, CH, CYC, palette C, fonts) and helpers shared by the whole pack
@@ -161,9 +161,9 @@ api/v1/kit/<pack>.js                @kit + all @shared blocks of the pack, plus 
 ```
 
 First line of every `e/<id>.txt` and `kit/<pack>.js`:
-`// Motion Prompt #<id> · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#<id>`
+`// Motion Prompt #<id> · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#<id>`
 
-Live demo deep link: `https://showheyohtaki.github.io/motion-prompt/#<id>`.
+Live demo deep link: `https://ecafe8.github.io/motion-prompt/#<id>`.
 
 ## Tooling
 

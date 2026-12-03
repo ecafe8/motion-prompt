@@ -1,0 +1,14 @@
+请使用「层叠纸雕（Layered paper art）」,「图像生成常用的画风名称」中的一个名称。
+Motion Prompt #206
+
+含义: 彩纸剪开层层叠放，靠阴影做出纵深
+示例展示: The same line drawing becomes many layers of cut colored paper; shadows fall where the layers step, giving depth.
+规格:
+- Material: cut colored paper stacked in many layers
+- Look: shadows fall at each step between layers, giving depth
+- Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+适用场景: For warm, dimensional visuals like a picture book or a card.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/206.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

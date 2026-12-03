@@ -1,0 +1,16 @@
+请使用「下拉选择框（Dropdown (select)）」,「UI 组件」中的一个名称。
+Motion Prompt #053
+
+含义: 点击字段展开选项列表
+示例展示: Clicking the field opens four options below it; picking "Nagoya" closes the list and fills the field.
+规格:
+- 4.5 s cycle on a 542×191 card. A 260×38 field (radius 8) shows a placeholder and a chevron; the cursor clicks it at 1.0 s.
+- Open amount: 0→1 over 1.0–1.25 s with easeOutCubic. The list (white 260×112, shadow blur 18) fades in while dropping 6 px. The chevron turns 180° and the field border becomes 2 px blue.
+- Four options 26 px apart (Tokyo, Osaka, Nagoya, Fukuoka in Japanese). As the cursor moves down, Osaka is highlighted light blue from 1.55 s and Nagoya from 1.95 s.
+- Click on Nagoya at 2.3 s: the list closes over 2.3–2.45 s (1 − easeInOutCubic); the placeholder fades out over 2.2–2.3 s and "Nagoya" fades in over 2.32–2.42 s.
+- Reset: Nagoya fades out over 3.9–4.08 s, then the placeholder returns over 4.1–4.3 s, so the two texts never overlap.
+适用场景: Use it in a form when people pick one value from a fixed list.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/053.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/ui.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

@@ -1,4 +1,4 @@
-// Motion Prompt #208 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#208
+// Motion Prompt #208 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#208
 //
 // Line art / ラインアート
 // Pack: artstyle (Art styles for image generation) · element 16 · Category: Graphic styles
@@ -11,8 +11,8 @@
 // When to use it: For coloring pages, field guides or packaging where the beauty of the line should show.
 // Tags: line art, pen drawing, ink, outline, monoline, drawing
 // Size: 539x208 px · Cycle: 4.7 s
-// Needs: kit artstyle -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/artstyle.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#208
+// Needs: kit artstyle -> https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#208
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

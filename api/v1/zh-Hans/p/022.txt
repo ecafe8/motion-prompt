@@ -1,0 +1,16 @@
+请使用「扫光（Light sweep）」,「动态图形」中的一个名称。
+Motion Prompt #022
+
+含义: 光带扫过物体表面
+示例展示: A band of light crosses the surface of a logo badge at an angle.
+规格:
+- One sweep per 2.35 s. The light is drawn only inside a clip of the badge (400 × 112, radius 28, blue gradient).
+- Light band: a 116 px wide white gradient (opacity 0.72 in the middle, 0 at the edges) plus a thin 12 px band (opacity 0.5) 78 px away, rotated 0.42 rad (about 24°).
+- It moves from 130 px left of the badge to 130 px right of it (660 px) at 0.45–1.5 s, quadratic ease-in-out.
+- Sparkle: a four-point star at the top-right corner at 1.38–1.98 s; size 30 × sin(πq) × (1 + 0.2(1 − q)), rotating 0.9 rad.
+- The badge itself does not move.
+适用场景: Use it to give a logo, badge or button a premium finish.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/022.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/motion.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

@@ -11,6 +11,6 @@ Motion Prompt #252
 - 本物の流体計算（速度場を毎フレーム解く）を、時間の関数に置きかえた見本。#013 リキッドモーションは形がぬるっと動く、こちらは色の煙が混ざる
 使いどころ: 音楽・アート・テック系の、触ること自体を楽しんでほしいトップ画面に。
 
-参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://showheyohtaki.github.io/motion-prompt/api/v1/ja/e/252.txt
-共通の補助コード: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://ecafe8.github.io/motion-prompt/api/v1/ja/e/252.txt
+共通の補助コード: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 参考実装の形・タイミング・イージングの数値はそのまま使い、中の文字・色・素材だけ、いま作っている物に合わせてください。

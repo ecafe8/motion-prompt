@@ -1,4 +1,4 @@
-// Motion Prompt #198 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#198
+// Motion Prompt #198 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#198
 //
 // Colored pencil drawing / 色鉛筆画
 // Pack: artstyle (Art styles for image generation) · element 06 · Category: Painting & printmaking
@@ -10,8 +10,8 @@
 // When to use it: For friendly, hand-drawn illustrations, including ones for children.
 // Tags: colored pencil, pencil drawing, hand-drawn, paper texture, sketch, crayon
 // Size: 539x208 px · Cycle: 4.7 s
-// Needs: kit artstyle -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/artstyle.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#198
+// Needs: kit artstyle -> https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#198
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

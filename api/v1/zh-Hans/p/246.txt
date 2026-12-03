@@ -1,0 +1,16 @@
+请使用「揭示式页脚（Reveal footer）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #246
+
+含义: 正文上移，露出固定在底部的页脚
+示例展示: At the end of the page the white content rises with a shadow and uncovers a blue footer that was fixed underneath; the footer content slides up a little as it appears.
+规格:
+- A 511 × 170 viewport; the footer (130 px high, blue #2F6BEB) is fixed to the bottom. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Scroll: 0→130 px over 0.35–2.0 s, 130→0 over 3.0–4.35 s (cubic ease-in-out). The white content sits above the footer and moves up by the scroll amount.
+- Bottom edge of the content: radius 0 → 14 (reaching full at q × 3), shadow blur 18, offset 6 down, opacity 0 → 0.35 (q × 4), with q = scroll / 130.
+- Footer content slides from 26 × (1 − q) px below to its place: a two-line heading (28 px, the second line light blue #C9D8FB), four links and a white round button with a blue arrow.
+- In CSS: make the footer position: sticky; bottom: 0 (or fixed) and give the main content a background and a higher z-index.
+适用场景: Use it to give the closing call to action (contact, hiring, newsletter) a memorable last screen.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/246.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

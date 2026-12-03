@@ -1,0 +1,16 @@
+请使用「子弹时间（Bullet time）」,「镜头运动与转场（第 2 弹）」中的一个名称。
+Motion Prompt #191
+
+含义: 时间静止，相机绕主体旋转
+示例展示: Time nearly stops at the top of a jump while the camera circles around the person.
+规格:
+- Footage time: runs normally for 0–1.5 s, at 0.1× from 1.5 s to 3.3 s (only 0.18 s of footage in 1.8 s), then normally again (footage time = u - 1.62)
+- Subject: a person 9 m away jumps on a parabola over footage time 0.6–2.6 s (peak 1.1 m, arms raised); during the slow part they seem to hang near the top (45–54% through); nine leaves fall on the same footage time
+- Camera: during the slow part it travels on a circle of radius 6 m around the person from -0.6 rad to +0.6 rad (about 69°), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1)); always facing the centre, height 1.6 m, pitch -0.05 rad
+- The next 4.7 s pass circles the other way (+0.6 → -0.6 rad), so the 9.4 s loop is seamless (#030 Orbit does not stop time)
+- A dashed circle of radius 1.3 m on the ground and a ring of trees at 10 m; top-right readout shows "×1.0" → "BULLET ×0.1" → "×1.0"
+适用场景: To show a decisive moment in three dimensions, or as the highlight of an action scene.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/191.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/camera2.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

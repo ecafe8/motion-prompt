@@ -1,0 +1,14 @@
+请使用「扁平插画（Flat illustration）」,「图像生成常用的画风名称」中的一个名称。
+Motion Prompt #207
+
+含义: 只有平涂色块，没有线条和阴影
+示例展示: The same line drawing becomes a picture made only of flat areas of color, with no outlines and no shadows.
+规格:
+- Look: shapes made only of flat fills of color
+- Avoid: outlines, shadows and gradients
+- Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+适用场景: For clean illustrations on websites, in apps or in slides.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/207.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

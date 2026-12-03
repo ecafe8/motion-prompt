@@ -1,4 +1,4 @@
-// Motion Prompt #209 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#209
+// Motion Prompt #209 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#209
 //
 // Pixel art / ドット絵（ピクセルアート）
 // Pack: artstyle (Art styles for image generation) · element 17 · Category: Digital, 3D & materials
@@ -10,8 +10,8 @@
 // When to use it: For game-like or retro icons and banners.
 // Tags: pixel art, dot art, 8-bit, retro game, sprite, low resolution
 // Size: 539x208 px · Cycle: 4.7 s
-// Needs: kit artstyle -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/artstyle.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#209
+// Needs: kit artstyle -> https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#209
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

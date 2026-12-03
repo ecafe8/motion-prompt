@@ -1,0 +1,16 @@
+请使用「翻牌显示（Split-flap）（Split-flap display）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #255
+
+含义: 像车站时刻牌一样逐字翻转更换
+示例展示: Eleven letter tiles on a black board split and flip, passing through a few letters on the way, to change TOKYO 09:30 → PARIS 11:05 → SEOUL 13:40.
+规格:
+- A 511 × 170 viewport: eleven 34 × 54 letter tiles (radius 5) 4 px apart. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Changes start at 0.5, 2.0 and 3.5 s (TOKYO 09:30 → PARIS 11:05 → SEOUL 13:40 → back). Letter i starts i × 0.045 s later.
+- Each flip takes 0.09 s. Letters that stay the same do not move; others flip 3 to 5 times through intermediate letters and stop on the new one.
+- One flip f (0–1): behind, the top half shows the next letter and the bottom half the current one. While f < 0.5 the current top half folds down by scaling vertically around the middle (darkening); from 0.5 the next bottom half unfolds downward.
+- #156 Text roll on hover rolls letters over and #129 Text scramble swaps random letters; a split-flap display shows the split tiles physically falling.
+适用场景: Use it for travel, events or countdowns, to change places, times or numbers with a mechanical feel.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/255.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

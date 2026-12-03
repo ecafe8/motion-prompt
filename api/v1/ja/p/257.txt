@@ -11,6 +11,6 @@ Motion Prompt #257
 - グラスモーフィズム（すりガラスでぼかす）と違い、ぼかさずにレンズのように曲げる。Apple が2025年に発表したデザインの名前でもある
 使いどころ: ナビゲーション・タブ・ボタンなど、写真や色の上に重ねる部品を、軽く新しく見せたいときに。
 
-参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://showheyohtaki.github.io/motion-prompt/api/v1/ja/e/257.txt
-共通の補助コード: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://ecafe8.github.io/motion-prompt/api/v1/ja/e/257.txt
+共通の補助コード: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 参考実装の形・タイミング・イージングの数値はそのまま使い、中の文字・色・素材だけ、いま作っている物に合わせてください。

@@ -1,4 +1,4 @@
-// Motion Prompt #220 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#220
+// Motion Prompt #220 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#220
 //
 // ピラミッド図 / Pyramid diagram
 // パック: diagram (資料で使う図解・グラフの名前) · element 04 · カテゴリ: 整理する図
@@ -11,8 +11,8 @@
 // 使いどころ: 土台から上へ積み上がる段階や、上ほど少ない階層を見せるとき。
 // タグ: pyramid, pyramid diagram, hierarchy, layers, levels, triangle, stack
 // サイズ: 539x208 px · 1周: 4.7 s
-// Needs: kit diagram -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/diagram.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#220
+// Needs: kit diagram -> https://ecafe8.github.io/motion-prompt/api/v1/kit/diagram.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#220
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

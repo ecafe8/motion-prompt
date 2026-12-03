@@ -1,0 +1,16 @@
+请使用「滚动叙事（Scrollytelling）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #241
+
+含义: 往下阅读时，固定在旁边的图随之切换
+示例展示: Scrolling the text column on the left changes the pinned sky picture on the right from morning to noon to night, colors, sun, moon and stars included, to match the step being read.
+规格:
+- A 511 × 170 viewport: three text steps on the left (120 px apart) and a pinned picture on the right (252 × 146, radius 10). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Scroll: step 0→1 over 0.25–1.05 s, 1→2 over 1.85–2.65 s, 2→0 over 3.6–4.4 s (cubic ease-in-out). The picture does not scroll (sticky).
+- The picture is a continuous function of the scroll position s (0–2): sky top #E4ECFE → #9DB8F6 → #2F6BEB, bottom white → #E4ECFE → #9DB8F6, the hills (#C9D8FB, #9DB8F6, #2F6BEB) interpolated the same way. A white sun rises and sets along an arc (gone by s = 1.25–1.7), the moon appears over s = 1.45–1.95 and the stars over s = 1.35–1.95.
+- The heading of the step being read is black and the others fade to pale gray (mixed by |s − step| × 1.4). A time label (07:00 / 12:00 / 21:00) sits at the top left of the picture.
+- #076 Pinning names the mechanism (holding a section in place). Scrollytelling names the storytelling pattern: the pinned graphic is redrawn for each step of the text.
+适用场景: Use it for "a day at", "how it is made" or a data story, where text and a graphic should be read step by step together.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/241.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

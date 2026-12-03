@@ -1,4 +1,4 @@
-// Motion Prompt #250 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#250
+// Motion Prompt #250 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#250
 //
 // ホログラムカード / Holographic card
 // パック: lp3 (LP・Webサイトの演出 第3弾) · element 10 · カテゴリ: 触れると反応する
@@ -12,8 +12,8 @@
 // 使いどころ: 会員証・チケット・限定品のカードなど、特別感を出したい1枚に。
 // タグ: holographic, holo, foil, card, tilt, rainbow, hover
 // サイズ: 539x208 px · 1周: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// 動く見本: https://showheyohtaki.github.io/motion-prompt/#250
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// 動く見本: https://ecafe8.github.io/motion-prompt/#250
 //
 // cells[i](k, w, h, u) … k = CanvasRenderingContext2D（呼ぶ側でクリアと save/restore 済み）、w・h = サイズ、u = 秒（0 以上 1周 未満）。u だけで絵が決まる。
 // ここから要素のコード。CELLS や定数・補助関数は kit にある。

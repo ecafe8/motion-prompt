@@ -1,0 +1,21 @@
+// Motion Prompt #206 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#206
+//
+// 层叠纸雕 / Layered paper art
+// 包: artstyle (图像生成常用的画风名称) · element 14 · 分类: 平面设计风格
+// 示例展示: The same line drawing becomes many layers of cut colored paper; shadows fall where the layers step, giving depth.
+// 动效规格:
+//   - Material: cut colored paper stacked in many layers
+//   - Look: shadows fall at each step between layers, giving depth
+//   - Sample: the same base sketch (a line drawing of a house, a tree and the sun on a hill) was given to an image model as a reference and redrawn in this style. A diagonal wipe turns the sketch into the style from 0.5 s to 1.35 s, the picture slowly zooms to 1.045x until 4.0 s, and it fades back to the sketch from 4.0 s to 4.5 s (one pass = 4.7 s, cubic ease-in-out)
+// 适用场景: For warm, dimensional visuals like a picture book or a card.
+// 标签: paper cut, layered paper, papercut, shadow box, depth, craft
+// 尺寸: 539x208 px · 循环: 4.7 s
+// 依赖: kit artstyle -> https://ecafe8.github.io/motion-prompt/api/v1/kit/artstyle.js
+// 动态示例: https://ecafe8.github.io/motion-prompt/#206
+//
+// cells[i](k, w, h, u):k = CanvasRenderingContext2D(调用方已清屏并包裹 save/restore),w,h = 尺寸,u = 秒(0 <= u < 循环)。画面仅取决于 u。
+// 以下为元素代码。CELLS、常量与辅助函数位于 kit 中。
+
+// @element 14
+// 重ね切り絵: 色紙を切って重ね、段差の影で奥行き
+CELLS[13] = (k, w, h, u) => gafu(k, w, h, u, '14');

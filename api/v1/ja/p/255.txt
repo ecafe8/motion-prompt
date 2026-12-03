@@ -11,6 +11,6 @@ Motion Prompt #255
 - #156 テキストロールは文字が回って入れ替わる、#129 テキストスクランブルはランダムな字が入れ替わる。パタパタ表示は割れた板が倒れる形そのものを見せる
 使いどころ: 旅行・イベント・カウントダウンなど、行き先や時刻・数字を、機械が切り替えるような手ざわりで見せたいときに。
 
-参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://showheyohtaki.github.io/motion-prompt/api/v1/ja/e/255.txt
-共通の補助コード: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+参考実装（Canvas 2D・時刻だけで絵が決まる関数）: https://ecafe8.github.io/motion-prompt/api/v1/ja/e/255.txt
+共通の補助コード: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 参考実装の形・タイミング・イージングの数値はそのまま使い、中の文字・色・素材だけ、いま作っている物に合わせてください。

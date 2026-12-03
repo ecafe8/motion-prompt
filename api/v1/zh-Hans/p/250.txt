@@ -1,0 +1,16 @@
+请使用「全息卡片（Holographic card）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #250
+
+含义: 倾斜时彩虹光泽在表面流动
+示例展示: On a light page, a card tilts toward a cursor circling round it. The foil (shades of blue in this sample, rainbow on a real card), the fine diagonal lines and a white glare move with the cursor, so the colors shift with the angle.
+规格:
+- A 511 × 170 viewport: a 172 × 112 card (radius 10) on a dark page. One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- The cursor moves in a figure eight: x = 255 + 112·sin(2πt/4.7), y = 86 + 40·sin(4πt/4.7); nx and ny are its position mapped to −1…1.
+- Tilt: ry = nx × 0.42 rad (about 24°) across, rx = −ny × 0.3 rad up and down. Drawn squeezed by cos(ry) and cos(rx) with a sin × 0.16 shear for perspective; the shadow moves 14 px the other way.
+- Foil: a linear gradient of blues and white laid in overlay (0.95) on a blue base (#9DB8F6 → #2F6BEB), its bands shifted by nx × 70 + ny × 30 px, plus diagonal lines every 5 px in soft-light.
+- Glare: a white radial light of radius 90 on the cursor side (nx × 70, ny × 40 from the center) in screen. Unlike #153 3D tilt, the point is the foil light that moves with the angle (rainbow on a real card; drawn here in shades of blue).
+适用场景: Use it on a member card, a ticket or a limited item, anything that should feel special and collectible.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/250.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

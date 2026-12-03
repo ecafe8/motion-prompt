@@ -1,4 +1,4 @@
-// Motion Prompt #257 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#257
+// Motion Prompt #257 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#257
 //
 // Liquid glass / リキッドグラス
 // Pack: lp3 (Landing page & web effects, part 3) · element 17 · Category: Backgrounds & textures
@@ -12,8 +12,8 @@
 // When to use it: Use it for navigation, tabs or buttons that float over photos and color, to make them feel light and current.
 // Tags: liquid-glass, glass, refraction, lens, navbar, apple
 // Size: 539x208 px · Cycle: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#257
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#257
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

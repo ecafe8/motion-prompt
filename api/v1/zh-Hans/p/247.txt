@@ -1,0 +1,16 @@
+请使用「封面流（Cover Flow）（Cover Flow）」,「落地页与网页效果（第 3 弹）」中的一个名称。
+Motion Prompt #247
+
+含义: 倾斜的封面旋转到正中
+示例展示: Square covers line up on a dark background; all but the center one are turned and overlapping. Each step swings the next cover round to the front and the title changes. Reflections on the floor.
+规格:
+- A 511 × 170 viewport: covers of 88 × 88 on a light background (white → #F1F0EE). One pass takes 4.7 s (twice per 9.4 s pack cycle).
+- Front index p: 0→1 over 0.25–0.75 s, 1→2 over 1.05–1.55 s, 2→3 over 1.85–2.35 s, 3→0 over 3.0–4.3 s (cubic ease-in-out).
+- Cover i has rel = i − p. Horizontal offset: rel × 74 px while |rel| < 1, then 74 + (|rel| − 1) × 30 px. Rotation = clamp(|rel|) × 62° (mirrored on each side); turned covers are washed out with white (up to 45%).
+- Drawn far to near, the front one last. A flipped reflection (opacity 0.22) fades into the floor gradient. The front title shows only while p is near a whole number.
+- Unlike #058 Carousel (slide sideways one by one), the covers on both sides are turned away and stacked like a 3D shelf.
+适用场景: Use it to browse albums, books or packaging, anything with a cover people pick by sight.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/247.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

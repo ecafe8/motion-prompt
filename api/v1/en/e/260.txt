@@ -1,4 +1,4 @@
-// Motion Prompt #260 · MIT License (c) 2026 Shohei Ohtaki · https://showheyohtaki.github.io/motion-prompt/#260
+// Motion Prompt #260 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#260
 //
 // Caustics / コースティクス
 // Pack: lp3 (Landing page & web effects, part 3) · element 20 · Category: Backgrounds & textures
@@ -12,8 +12,8 @@
 // When to use it: Use it as the background on pool, beach, resort or drink sites that should feel like cool water.
 // Tags: caustics, water, shader, webgl, pool, light, background
 // Size: 539x208 px · Cycle: 9.4 s
-// Needs: kit lp3 -> https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
-// Live demo: https://showheyohtaki.github.io/motion-prompt/#260
+// Needs: kit lp3 -> https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
+// Live demo: https://ecafe8.github.io/motion-prompt/#260
 //
 // cells[i](k, w, h, u): k = CanvasRenderingContext2D (already cleared and wrapped in save/restore by the caller), w,h = size, u = seconds in [0, cycle). The picture depends only on u.
 // Element code starts here. CELLS, constants and helpers live in the kit.

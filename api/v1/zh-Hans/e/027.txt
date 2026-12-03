@@ -1,0 +1,25 @@
+// Motion Prompt #027 · MIT License (c) 2026 Shohei Ohtaki · https://ecafe8.github.io/motion-prompt/#027
+//
+// 推镜头 / Dolly in
+// 包: camera (镜头运动与转场) · element 03 · 分类: 镜头运动
+// 示例展示: The camera itself moves toward the subject; near objects grow and pass quickly while the distant mountains barely change.
+// 动效规格:
+//   - Camera: moves forward (in depth) 0 m → 5.8 m; height 1.5 m, direction and focal length (330 px, shown as 24mm) fixed
+//   - Timing: 0.5 s to 3.4 s (2.9 s), cubic ease-in-out (about cubic-bezier(0.65,0,0.35,1))
+//   - Subject: a person stands still 8 m ahead; distance goes 8 m → 2.2 m, so they appear about 3.6× larger
+//   - Parallax: a foreground post (1.5 m left, 3.6 m deep) and a rock (1.6 m right, 4.8 m deep) pass out of frame; mountains 120 m+ away stay almost the same size
+//   - Return: hold 3.4–4.2 s, then cross-fade back to the start over the last 0.5 s (one pass = 4.7 s)
+//   - The top-right readout stays at 24mm (the difference from 04 Zoom in)
+// 适用场景: To move in on a person or detail while keeping a sense of depth.
+// 标签: dolly, dolly in, push in, track in, move forward, parallax, camera move
+// 尺寸: 539x208 px · 循环: 9.4 s
+// 依赖: kit camera -> https://ecafe8.github.io/motion-prompt/api/v1/kit/camera.js
+// 动态示例: https://ecafe8.github.io/motion-prompt/#027
+//
+// cells[i](k, w, h, u):k = CanvasRenderingContext2D(调用方已清屏并包裹 save/restore),w,h = 尺寸,u = 秒(0 <= u < 循环)。画面仅取决于 u。
+// 以下为元素代码。CELLS、常量与辅助函数位于 kit 中。
+
+// @element 03
+// 03 ドリーイン: カメラ位置が前へ（手前は大きく、奥はほぼそのまま）
+CELLS[2] = shot(camCell((k, w, h, p) => world(k, w, h, cam({ z: lerp(0, 5.8, p) }), { person: { z: 8 }, fg: [[-1.5, 3.6], [1.6, 4.8, 'rock']] }),
+  p => mm(F0)));

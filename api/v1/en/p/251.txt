@@ -11,6 +11,6 @@ Spec:
 - #083 Cursor follower is one dot chasing the cursor and #157 Hover image reveal shows the photo of a list row; an image trail leaves many photos along the path.
 When to use it: Use it on photographer, designer or studio portfolios to show the amount of work in a playful way.
 
-Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://showheyohtaki.github.io/motion-prompt/api/v1/en/e/251.txt
-Shared helper code: https://showheyohtaki.github.io/motion-prompt/api/v1/kit/lp3.js
+Reference implementation (Canvas 2D, a function whose picture depends only on the time): https://ecafe8.github.io/motion-prompt/api/v1/en/e/251.txt
+Shared helper code: https://ecafe8.github.io/motion-prompt/api/v1/kit/lp3.js
 Keep the shapes, timing and easing values of the reference implementation as they are, and change only the text, colours and assets to fit what I am making.

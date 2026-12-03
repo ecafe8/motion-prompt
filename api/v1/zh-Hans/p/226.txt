@@ -1,0 +1,16 @@
+请使用「气泡图（Bubble chart）」,「资料中常用的图解与图表名称」中的一个名称。
+Motion Prompt #226
+
+含义: 用圆的大小表示第三个数字
+示例展示: Five semi-transparent circles of different sizes grow one by one on L-shaped axes; only the largest is dark blue.
+规格:
+- Axes: the same L-shaped axes and grid lines as #225 Scatter plot; they stay for the whole cycle
+- Circles: five, radius 14–44 px, semi-transparent fill (opacity 0.5; the largest is dark blue at 0.42) with a 2.5 px outline in the same color
+- Motion: from 0.45 s, 0.24 s apart, each grows over 0.5 s with a small overshoot (ease-out-back)
+- Unlike #225 Scatter plot: only a few points, and the circle size carries a third number
+- End: the axes and grid stay; only the data fades out from 4.15 s to 4.55 s (one pass = 4.7 s)
+适用场景: To compare three numbers at once: across, up and size.
+
+参考实现(Canvas 2D,画面仅取决于时间的函数): https://ecafe8.github.io/motion-prompt/api/v1/zh-Hans/e/226.txt
+共享辅助代码: https://ecafe8.github.io/motion-prompt/api/v1/kit/diagram.js
+保持参考实现的形状、时间与缓动数值不变,仅修改其中的文字、颜色与素材,以适配我正在制作的内容。

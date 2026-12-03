@@ -12,9 +12,9 @@ You do not have to write the code yourself. The prompts in [`make-your-own/promp
 
 | Way in | What | How to send it | Where it goes |
 |---|---|---|---|
-| A pack of names | The names of your field with moving samples, or another language for an existing pack | A pull request (or [Suggest names or a pack](https://github.com/showheyohtaki/motion-prompt/issues/new?template=1-contribution.yml) to talk it over first) | `packs/<pack>/` |
-| An example you found | A post on X that shares names with samples (your own is welcome) | [Suggest an example](https://github.com/showheyohtaki/motion-prompt/issues/new?template=2-example.yml) | `examples/found.json` and the [examples page](https://showheyohtaki.github.io/motion-prompt/found.html) |
-| A contribution | Something you made with make-your-own (videos, HTML, a cheat-sheet image), or a fix to a name | A pull request or [Suggest names or a pack](https://github.com/showheyohtaki/motion-prompt/issues/new?template=1-contribution.yml) | `make-your-own/examples/<slug>/<lang>/` and so on |
+| A pack of names | The names of your field with moving samples, or another language for an existing pack | A pull request (or [Suggest names or a pack](https://github.com/ecafe8/motion-prompt/issues/new?template=1-contribution.yml) to talk it over first) | `packs/<pack>/` |
+| An example you found | A post on X that shares names with samples (your own is welcome) | [Suggest an example](https://github.com/ecafe8/motion-prompt/issues/new?template=2-example.yml) | `examples/found.json` and the [examples page](https://ecafe8.github.io/motion-prompt/found.html) |
+| A contribution | Something you made with make-your-own (videos, HTML, a cheat-sheet image), or a fix to a name | A pull request or [Suggest names or a pack](https://github.com/ecafe8/motion-prompt/issues/new?template=1-contribution.yml) | `make-your-own/examples/<slug>/<lang>/` and so on |
 
 "Make-your-own examples" are things you made yourself; "examples you found" are other people's posts on X.
 
@@ -25,7 +25,7 @@ You do not have to write the code yourself. The prompts in [`make-your-own/promp
 - The introduction is one line in our own words. It does not copy the post and does not read as if the author recommends this site.
 - We list posts with samples the author made (moving samples with names, cheat sheets and so on). We do not list posts that use someone else's work without credit, posts that only quote another post, posts that are mainly advertising a paid course or a product, or company ads.
 - The examples page has no ads for courses or services.
-- Requests to remove or correct an entry come in through the [issue form](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml), and we act on them as soon as they are confirmed.
+- Requests to remove or correct an entry come in through the [issue form](https://github.com/ecafe8/motion-prompt/issues/new?template=3-removal.yml), and we act on them as soon as they are confirmed.
 
 ### We only take what can be released under MIT
 
