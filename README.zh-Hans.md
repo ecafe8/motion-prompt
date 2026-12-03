@@ -254,7 +254,7 @@ python3 -m http.server 8000
 
 代码、视频与图像均可商用。使用元素代码时,保留其首行(`// Motion Prompt #ID · MIT License (c) 2026 Shohei Ohtaki · …`)。
 
-请求删除或更正收录内容,请用[删除/更正表单](https://github.com/ecafe8/motion-prompt/issues/new?template=3-removal.yml)。确认后我们会尽快处理。
+请求删除或更正收录内容,请用[删除/更正表单](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml)。确认后我们会尽快处理。
 
 ## 致谢
 

@@ -257,7 +257,7 @@ Open `http://localhost:8000/` to see the gallery (`index.html`). In a clone, `no
 
 Commercial use is allowed, for the code, the videos and the images. When you use an element's code, keep its first line (`// Motion Prompt #ID · MIT License (c) 2026 Shohei Ohtaki · …`).
 
-To ask for something to be removed or corrected, use the [removal or correction form](https://github.com/ecafe8/motion-prompt/issues/new?template=3-removal.yml). We act on it as soon as the request is confirmed.
+To ask for something to be removed or corrected, use the [removal or correction form](https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml). We act on it as soon as the request is confirmed.
 
 ## Acknowledgements
 

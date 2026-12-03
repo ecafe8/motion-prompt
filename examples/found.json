@@ -1,5 +1,5 @@
 {
-  "about": "Posts by other people who share names with samples. Only the post ID, URL and a one-line introduction written by this repository are kept here. The posts themselves are shown with X's official embed and belong to their authors; they are not covered by this repository's MIT License. To ask for a removal or a correction: https://github.com/ecafe8/motion-prompt/issues/new?template=3-removal.yml",
+  "about": "Posts by other people who share names with samples. Only the post ID, URL and a one-line introduction written by this repository are kept here. The posts themselves are shown with X's official embed and belong to their authors; they are not covered by this repository's MIT License. To ask for a removal or a correction: https://github.com/showheyohtaki/motion-prompt/issues/new?template=3-removal.yml",
   "updated": "2026-10-14",
   "themes": [
     { "slug": "web-motion", "ja": "Web・LPの動き", "en": "Web and landing-page motion" },
